@@ -36,3 +36,54 @@
     transform: rotate(360deg);
   }
 }
+
+form{
+  width: 1170px;
+  margin: auto;
+  display: flex;
+  gap: 20px;
+}
+
+form input{
+  height: 40px;
+  flex-basis: 80%;
+}
+
+form button{
+  flex-basis: 20%;
+}
+
+.outerDiv{
+  width: 1170px;
+  margin: auto;
+}
+
+.outerDiv ul{
+  margin: 0px;
+  padding: 0px;
+  margin-top: 50px;
+  list-style-type: none;
+}
+
+.outerDiv ul li{
+  color: white;
+  padding: 10px;
+  font-size: 25px;
+  margin-bottom: 20px;
+  position: relative;
+  text-align: left;
+  background-color: black; 
+}
+
+.outerDiv ul li span{
+  position: absolute;
+  right: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.completetodo{
+  text-decoration: line-through;
+  color:black;
+  background-color: lavenderblush;
+}
